@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #C49E85;
+    text-align: center;
+}
+h1{
+    margin-top:1.79rem;
+    color:#422615;
+    text-shadow: 0 0 0.5rem rgba(0,0,0,0.2);
+    font-size: 2.2rem;
+}
+.game-container{
+    height: 67vh;
+    display: flex;
+    justify-content: center;
+    margin-top:2rem;
+}
+.game{
+    height:60vmin;
+    width:60vmin;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:0.9vmin;
+}
+.box{
+    height:19vmin;
+    width:19vmin;
+    background-color:#6B4B3E;
+    border-radius: 2vh;
+    border:none;
+    box-shadow: 2px 2px 2px 0px rgba(0,0,0,0.5);
+    color:#FFD6AF;
+    font-size: 3.5rem;
+}
+#reset, #new{
+    background-color: #FFD6AF;
+    color:#422615;
+    box-shadow: 2px 2px 2px 0px rgba(0,0,0,0.5);
+    width:25vmin;
+    height:7vmin;
+    font-size: 1.5rem;
+    border-radius: 2vh;
+    border:none;
+}
+.msg{
+    height: 95vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:5rem;
+}
+#msg-win{
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color:#422615;
+    font-weight: 600;
+}
+.invisible{
+    display: none;
+}
+
+/* Responsive Part */
+@media (max-width: 480px) {
+#reset, #new{
+    font-size: 0.9rem;
+}
+.box{
+    font-size: 2rem;
+}
+.game-container{
+    height: 40vh;
+}
+h1{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+#msg-win{
+    font-size:1.7rem;
+}
+.msg{
+    height:90vmin ;
+    gap:1.7rem;
+}
+
+}
+
+@media (min-width: 1025px) and (max-width:1440px) {
+#reset, #new{
+    font-size: 2rem;
+}
+
+h1{
+    margin-top: 1.7rem;
+    font-size: 4rem;
+}
+#msg-win{
+    font-size: 4rem;
+}
+.msg{
+    height:105vmin ;
+    gap:2rem;
+}
+
+}
+
+@media (min-width: 481px) and (max-width:1024px) {
+#reset, #new{
+    font-size: 2rem;
+    width: 30vmin;
+}
+
+h1{
+    margin-top: 1.7rem;
+    font-size: 3rem;
+}
+#msg-win{
+    font-size: 2.5rem;
+}
+.msg{
+    height:120vmin ;
+    gap:2rem;
+}
+
+}
